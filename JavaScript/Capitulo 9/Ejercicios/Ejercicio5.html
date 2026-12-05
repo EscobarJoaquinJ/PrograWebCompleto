@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 5 -->
+<!-- Ejercicio 9.11 del libro -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 5</title>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC9.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicio 5</h1>
+
+        <p><strong>Escriba instrucciones que asignen enteros aleatorios a la variable <code>n</code> en los siguientes rangos:</strong></p>
+
+        <p><strong>a) 1 &le; n &le; 2</strong></p>
+        <p><strong>Respuesta:</strong></p>
+        <pre><code>n = Math.floor( 1 + Math.random() * 2 );</code></pre>
+
+        <p><strong>b) 1 &le; n &le; 100</strong></p>
+        <p><strong>Respuesta:</strong></p>
+        <pre><code>n = Math.floor( 1 + Math.random() * 100 );</code></pre>
+
+        <p><strong>c) 0 &le; n &le; 9</strong></p>
+        <p><strong>Respuesta:</strong></p>
+        <pre><code>n = Math.floor( Math.random() * 10 );</code></pre>
+
+        <p><strong>d) 1000 &le; n &le; 1112</strong></p>
+        <p><strong>Respuesta:</strong></p>
+        <pre><code>n = Math.floor( 1000 + Math.random() * 113 );</code></pre>
+
+        <p><strong>e) -1 &le; n &le; 1</strong></p>
+        <p><strong>Respuesta:</strong></p>
+        <pre><code>n = Math.floor( -1 + Math.random() * 3 );</code></pre>
+
+        <p><strong>f) -3 &le; n &le; 11</strong></p>
+        <p><strong>Respuesta:</strong></p>
+        <pre><code>n = Math.floor( -3 + Math.random() * 15 );</code></pre>
+
+        <hr>
+
+        <h3><strong>Explicaci&oacute;n general:</strong></h3>
+        <p>Para generar un entero aleatorio dentro del rango <code>a &le; n &le; (a + b - 1)</code>, se utiliza la f&oacute;rmula general:</p>
+        <pre><code>n = Math.floor( a + Math.random() * b );</code></pre>
+        <p>donde:</p>
+        <ul>
+            <li><code>a</code> es el <em>valor de desplazamiento</em> (el límite inferior del rango).</li>
+            <li><code>b</code> es el <em>factor de escala</em> (la cantidad total de números enteros posibles dentro del intervalo, calculado como <code>m&aacute;x - m&iacute;n + 1</code>).</li>
+        </ul>
+    </body>
+</html>

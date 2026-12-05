@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 9 -->
+<!-- Ejercicio 11.10 del libro -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 9</title>
+        <script src="Ejercicio9.js"></script>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC11.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicio 9</h1>
+        <h2>Desglose de un número telefónico</h2>
+
+        <!-- Instrucción del ejercicio -->
+        <p>
+            Escriba una aplicaci&oacute;n que reciba como entrada un n&uacute;mero telef&oacute;nico como una cadena de la forma <code>(555) 555-5555</code> o <code>(555)555-5555</code>. La aplicaci&oacute;n deber&aacute; utilizar el m&eacute;todo <code>String split</code> para extraer el c&oacute;digo de &aacute;rea como un token, los primeros tres d&iacute;gitos del n&uacute;mero telef&oacute;nico como otro token y los &uacute;ltimos cuatro d&iacute;gitos del n&uacute;mero telef&oacute;nico como otro token. Muestre en pantalla el c&oacute;digo de &aacute;rea en un campo de texto y el n&uacute;mero telef&oacute;nico de siete d&iacute;gitos en otro campo de texto.
+        </p>
+
+        <form action="#">
+            <p>
+                <label for="telefonoInput">Introduzca el n&uacute;mero telef&oacute;nico:</label><br>
+                <input id="telefonoInput" type="text" size="25" value="(555) 555-5555">
+                <input id="botonDesglosar" type="button" value="Desglosar número">
+            </p>
+
+            <fieldset style="max-width: 450px;">
+                <legend><strong>Resultados del desglose:</strong></legend>
+                <p>
+                    <label for="codigoArea">C&oacute;digo de &aacute;rea (3 d&iacute;gitos):</label><br>
+                    <input id="codigoArea" type="text" size="10" readonly>
+                </p>
+                <p>
+                    <label for="numeroSieteDigitos">N&uacute;mero telef&oacute;nico (7 d&iacute;gitos):</label><br>
+                    <input id="numeroSieteDigitos" type="text" size="15" readonly>
+                </p>
+            </fieldset>
+        </form>
+
+        <div id="mensajeError" style="color: red; margin-top: 10px;"></div>
+    </body>
+</html>

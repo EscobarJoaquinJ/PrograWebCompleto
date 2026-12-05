@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 16 -->
+<!-- Ejercicio 11.17 del libro -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 16</title>
+        <script src="Ejercicio16.js"></script>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC11.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicio 16</h1>
+        <h2>Conversión de código entero a carácter</h2>
+
+        <!-- Instrucción del ejercicio -->
+        <p>
+            Escriba una secuencia de comandos que reciba como entrada un c&oacute;digo entero para un car&aacute;cter y que muestre el car&aacute;cter correspondiente.
+        </p>
+
+        <form action="#">
+            <p>
+                <label for="codigoInput">Introduzca el c&oacute;digo entero del car&aacute;cter (ej. 65, 97, 64, 8364):</label><br>
+                <input id="codigoInput" type="number" min="0" max="65535" value="65">
+                <input id="botonConvertir" type="button" value="Mostrar carácter">
+            </p>
+
+            <fieldset style="max-width: 450px;">
+                <legend><strong>Resultado de la conversión:</strong></legend>
+                <p>
+                    <label for="caracterObtenido">Car&aacute;cter correspondiente:</label><br>
+                    <input id="caracterObtenido" type="text" size="10" readonly style="font-size: 1.3em; font-weight: bold; text-align: center;">
+                </p>
+                <p>
+                    <label for="notacionHex">Representaci&oacute;n Unicode / ASCII:</label><br>
+                    <input id="notacionHex" type="text" size="25" readonly>
+                </p>
+            </fieldset>
+        </form>
+
+        <div id="mensajeError" style="color: red; margin-top: 10px;"></div>
+    </body>
+</html>

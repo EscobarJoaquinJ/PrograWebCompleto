@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+
+<!-- Autoevaluacion -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Autoevaluacion</title>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC8.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicios de autoevaluacion</h1>
+
+        <h2>Indique si cada uno de los siguientes enunciados es <em>verdadero</em> o <em>falso</em>. Si es <em>falso</em>, explique por qué.</h2>
+
+        <h3>
+            <ul>
+                <li>a) El caso <code>default</code> es requerido en la instrucción de selección <code>switch</code>.</li>
+                <li>b) La instrucción <code>break</code> es requerida en el último caso de una instrucción de selección <code>switch</code>.</li>
+                <li>c) La expresión <code>( x &gt; y &amp;&amp; a &lt; b )</code> es verdadera si <code>x &gt; y</code> es verdadera, o si <code>a &lt; b</code> es verdadera.</li>
+                <li>d) Una expresión que contiene el operador <code>||</code> es verdadera si uno o ambos de sus operandos son verdaderos.</li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) Falso. El caso <code>default</code> es opcional. Si no se necesita una acción predeterminada, entonces no hay necesidad de un caso <code>default</code> [1, 2].</li>
+            <li>b) Falso. La instrucción <code>break</code> se utiliza para salir de <code>switch</code>; no se requiere para el último caso en <code>switch</code> [1, 2].</li>
+            <li>c) Falso. Ambas expresiones relacionales deben ser verdaderas para que toda la expresión sea verdadera cuando se utilice el operador <code>&amp;&amp;</code> [1, 2].</li>
+            <li>d) Verdadero. [1, 2]</li>
+        </ul>
+
+        <h2>Escriba una instrucción (o conjunto de instrucciones) de JavaScript para realizar cada una de las siguientes tareas:</h2>
+
+        <h3>
+            <ul>
+                <li>a) Sumar los enteros impares entre 1 y 99. Utilice una instrucción <code>for</code>. Suponga que se han declarado las variables <code>suma</code> y <code>cuenta</code> [1, 2].</li>
+                <li>b) Calcular el valor de 2.5 elevado a la potencia de 3. Use el método <code>pow</code> [1, 2].</li>
+                <li>c) Imprimir los enteros del 1 al 20 mediante el uso de un ciclo <code>while</code> y la variable contador <code>x</code>. Suponga que la variable <code>x</code> se ha declarado, pero no se ha inicializado. Imprima solamente cinco enteros por línea [1, 2].</li>
+                <li>d) Repita el ejercicio 8.2 (c), pero ahora use una instrucción <code>for</code> [2, 3].</li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a)
+                <pre><code>suma = 0;
+for ( cuenta = 1; cuenta &lt;= 99; cuenta += 2 )
+   suma += cuenta;</code></pre>
+            </li>
+            <li>b)
+                <pre><code>Math.pow( 2.5, 3 );</code></pre>
+            </li>
+            <li>c)
+                <pre><code>x = 1;
+document.writeln( "&lt;p&gt;" );
+while ( x &lt;= 20 ) 
+{
+   document.write( x + " " );
+   if ( x % 5 == 0 )
+      document.write( "&lt;/p&gt;&lt;p&gt;" );
+   ++x;
+}</code></pre>
+            </li>
+            <li>d)
+                <pre><code>document.writeln( "&lt;p&gt;" );
+for ( x = 1; x &lt;= 20; x++ ) 
+{
+   document.write( x + " " );
+   if ( x % 5 == 0 )
+      document.write( "&lt;/p&gt;&lt;p&gt;" );
+}
+document.writeln( "&lt;/p&gt;" );</code></pre>
+            </li>
+        </ul>
+
+        <h2>Encuentre el error en cada uno de los siguientes segmentos de código y explique cómo corregirlo:</h2>
+
+        <h3>
+            <ul>
+                <li>a) Encuentre el error en el siguiente segmento de código, y explique cómo corregirlo:
+                    <pre><code>x = 1;
+while ( x &lt;= 10 ) ;
+   ++x;
+}</code></pre>
+                </li>
+                <li>b) Encuentre el error en el siguiente segmento de código, y explique cómo corregirlo:
+                    <pre><code>switch ( n )
+{
+   case 1:
+      document.writeln( "El n&amp;uacute;mero es 1" );
+   case 2:
+      document.writeln( "El n&amp;uacute;mero es 2" );
+      break;
+   default:
+      document.writeln( "El n&amp;uacute;mero no es 1 ni 2" );
+      break;
+}</code></pre>
+                </li>
+                <li>c) El siguiente código debe imprimir los valores 1 a 10. Encuentre el error y explique cómo corregirlo:
+                    <pre><code>n = 1;
+while ( n &lt; 10 )
+   document.writeln( n++ );</code></pre>
+                </li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) Error: El punto y coma después del encabezado <code>while</code> provoca un ciclo infinito; además falta la llave izquierda de apertura (<code>{</code>) para el bloque del ciclo [1]. Corrección: Reemplazar el punto y coma por una llave izquierda (<code>{</code>), o eliminar tanto el punto y coma (<code>;</code>) como la llave derecha (<code>}</code>) [1].</li>
+            <li>b) Error: Falta una instrucción <code>break</code> en las instrucciones del primer <code>case</code> [1]. Corrección: Agregar una instrucción <code>break;</code> al final de las instrucciones para el primer <code>case</code> [1]. (Cabe mencionar que esta omisión no es necesariamente un error si se desea explícitamente que la instrucción del <code>case 2:</code> se ejecute siempre después de la del <code>case 1:</code>) [1].</li>
+            <li>c) Error: Se está utilizando un operador relacional inadecuado (<code>&lt;</code>) en la condición de continuación del ciclo <code>while</code>, lo que provoca que se impriman solo los números del 1 al 9 [2]. Corrección: Usar <code>&lt;=</code> en vez de <code>&lt;</code> (es decir, <code>n &lt;= 10</code>), o cambiar la condición a <code>n &lt; 11</code> [2].</li>
+        </ul>
+    </body>
+</html>

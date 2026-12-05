@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 23 -->
+<!-- Ejercicio 11.24 del libro: (Protección de cheques) -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 23</title>
+        <script src="Ejercicio23.js"></script>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC11.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicio 23</h1>
+        <h2>Protección de cheques</h2>
+
+        <!-- Instrucción del ejercicio -->
+        <p>
+            Escriba una secuencia de comandos que reciba como entrada un monto a imprimir sobre un cheque y que lo escriba mediante el formato de protecci&oacute;n de cheques, con asteriscos al principio si es necesario. Suponga que existen nueve espacios disponibles para imprimir el monto.
+        </p>
+
+        <form action="#">
+            <p>
+                <label for="montoInput">Introduzca el monto del cheque (ej. 99.87, 1230.60):</label><br>
+                <input id="montoInput" type="number" step="0.01" value="99.87">
+                <input id="botonProteger" type="button" value="Aplicar protección">
+            </p>
+
+            <fieldset style="max-width: 480px;">
+                <legend><strong>Monto impreso protegido (9 espacios):</strong></legend>
+                <p>
+                    <label for="montoProtegido">Monto impreso en el cheque:</label><br>
+                    <input id="montoProtegido" type="text" size="15" readonly style="font-family: monospace; font-size: 1.2em; font-weight: bold; letter-spacing: 2px;">
+                </p>
+            </fieldset>
+        </form>
+
+        <div id="mensajeError" style="color: red; margin-top: 10px;"></div>
+    </body>
+</html>

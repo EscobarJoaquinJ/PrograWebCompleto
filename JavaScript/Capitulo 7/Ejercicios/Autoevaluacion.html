@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<!-- Autoevaluacion -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Autoevaluacion</title>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC7.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicios de autoevaluacion</h1>
+
+        <h2>Complete las siguientes oraciones:</h2>
+
+        <h3>
+            <ul>
+                <li>a) Todas las secuencias de comandos pueden escribirse en términos de tres tipos de estructuras de control: ___, ___ y ___.</li>
+                <li>b) La instrucción de selección doble ___ se utiliza para ejecutar una acción cuando una condición es verdadera, y otra acción cuando esa condición es falsa.</li>
+                <li>c) Al proceso de repetir un conjunto de instrucciones un número específico de veces se le llama repetición ___.</li>
+                <li>d) Cuando no se sabe de antemano cuántas veces se repetirá un conjunto de instrucciones, se puede usar un valor ___ para terminar la repetición.</li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) secuencia, selección y repetición</li>
+            <li>b) <code>if...else</code></li>
+            <li>c) controlada por contador (o definida)</li>
+            <li>d) centinela (o de señal, de bandera o de prueba)</li>
+        </ul>
+
+        <h2>(Incrementar variable) Escriba cuatro instrucciones de JavaScript que sumen 1, cada una, a la variable <code>x</code>, que contiene un número.</h2>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) <code>x = x + 1;</code></li>
+            <li>b) <code>x += 1;</code></li>
+            <li>c) <code>++x;</code></li>
+            <li>d) <code>x++;</code></li>
+        </ul>
+
+        <h2>(Instrucciones en JavaScript) Escriba instrucciones en JavaScript para realizar cada una de las siguientes tareas:</h2>
+
+        <h3>
+            <ul>
+                <li>a) Asignar la suma de <code>x</code> y <code>y</code> a <code>z</code>, e incrementar el valor de <code>x</code> en 1 después del cálculo. Usar sólo una instrucción.</li>
+                <li>b) Evaluar si el valor de la variable <code>cuenta</code> es mayor que 10. De ser así, imprimir "Cuenta es mayor que 10".</li>
+                <li>c) Decrementar la variable <code>x</code> en 1, luego restarla a la variable <code>total</code>. Usar sólo una instrucción.</li>
+                <li>d) Calcular el residuo después de dividir <code>q</code> entre <code>divisor</code> y asignar el resultado a <code>q</code>. Escriba esta instrucción de dos maneras distintas.</li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) <code>z = x++ + y;</code></li>
+            <li>b)
+                <pre><code>if ( cuenta &gt; 10 )
+    document.writeln( "Cuenta es mayor que 10" );</code></pre>
+            </li>
+            <li>c) <code>total -= --x;</code></li>
+            <li>d) <code>q %= divisor;</code><br><code>q = q % divisor;</code></li>
+        </ul>
+
+        <h2>(Instrucciones en JavaScript) Escriba una instrucción en JavaScript para realizar cada una de las siguientes tareas:</h2>
+
+        <h3>
+            <ul>
+                <li>a) Declarar las variables <code>suma</code> y <code>x</code>.</li>
+                <li>b) Asignar 1 a la variable <code>x</code>.</li>
+                <li>c) Asignar 0 a la variable <code>suma</code>.</li>
+                <li>d) Sumar la variable <code>x</code> a <code>suma</code> y asignar el resultado a la variable <code>suma</code>.</li>
+                <li>e) Imprimir "La suma es: ", seguido del valor de la variable <code>suma</code>.</li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) <code>var suma, x;</code></li>
+            <li>b) <code>x = 1;</code></li>
+            <li>c) <code>suma = 0;</code></li>
+            <li>d) <code>suma += x;</code> (o <code>suma = suma + x;</code>)</li>
+            <li>e) <code>document.writeln( "La suma es: " + suma );</code></li>
+        </ul>
+
+        <h2>(Suma de enteros del 1 al 10) Combine las instrucciones que escribió en el ejercicio 7.4 para formar una secuencia de comandos que calcule e imprima la suma de los enteros del 1 al 10. Use la instrucción <code>while</code> para iterar a través de las instrucciones de cálculo e incremento. El ciclo debe terminar cuando el valor de <code>x</code> se vuelva 11.</h2>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>
+                <pre><code>var suma; // almacena el total
+var x; // variable contador de control
+
+x = 1;
+suma = 0;
+
+while ( x &lt;= 10 )
+{
+    suma += x;
+    ++x;
+} // fin de while
+
+document.writeln( "&lt;h1&gt;La suma es: " + suma + "&lt;/h1&gt;" );</code></pre>
+            </li>
+        </ul>
+
+        <h2>(Evaluación de expresiones con incremento) Determine el valor de cada variable después de realizar el cálculo. Suponga que, cuando se empieza a ejecutar cada instrucción, todas las variables tienen el valor entero 5.</h2>
+
+        <h3>
+            <ul>
+                <li>a) <code>producto *= x++;</code></li>
+                <li>b) <code>cociente /= ++x;</code></li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) Respuesta: <code>producto = 25</code>, <code>x = 6</code> <em>Explicación:</em> Debido al postincremento (<code>x++</code>), en el cálculo se utiliza el valor actual de <code>x</code> (5), resultando en <code>producto = 5 * 5 = 25</code>. Posteriormente, <code>x</code> se incrementa a 6.</li>
+            <li>b) Respuesta: <code>cociente = 0.833333...</code> (ó <code>5 / 6</code>), <code>x = 6</code> <em>Explicación:</em> Debido al preincremento (<code>++x</code>), primero se incrementa <code>x</code> en 1 (pasa a ser 6) y luego se realiza la división <code>cociente = 5 / 6 = 0.833333...</code>.</li>
+        </ul>
+
+        <h2>(Identificación de errores) Identifique y corrija los errores en cada uno de los siguientes segmentos de código:</h2>
+
+        <h3>
+            <ul>
+                <li>a)
+                    <pre><code>while ( c &lt;= 5 ) {
+    producto *= c;
+    ++c;</code></pre>
+                </li>
+                <li>b)
+                    <pre><code>if ( genero == 1 )
+    document.writeln( "Mujer" );
+else;
+    document.writeln( "Hombre" );</code></pre>
+                </li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) Error: Falta la llave derecha de cierre (<code>}</code>) del cuerpo de la instrucción <code>while</code>. Corrección: Agregar una llave derecha de cierre después de la instrucción <code>++c;</code>. Código corregido:
+                <pre><code>while ( c &lt;= 5 ) {
+    producto *= c;
+    ++c;
+}</code></pre>
+            </li>
+            <li>b) Error: El punto y coma (<code>;</code>) después de <code>else</code> produce un error lógico, haciendo que la segunda instrucción de salida se ejecute siempre. Corrección: Quitar el punto y coma después de <code>else</code>. Código corregido:
+                <pre><code>if ( genero == 1 )
+    document.writeln( "Mujer" );
+else
+    document.writeln( "Hombre" );</code></pre>
+            </li>
+        </ul>
+
+        <h2>(Ciclo infinito) ¿Qué está mal en la siguiente instrucción de repetición <code>while</code>?</h2>
+
+        <pre><code>while ( z &gt;= 0 )
+    suma += z;</code></pre>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>Explicación: El valor de la variable <code>z</code> nunca se cambia en el cuerpo de la instrucción <code>while</code> [1]. Por lo tanto, si la condición de continuación de ciclo (<code>z &gt;= 0</code>) es verdadera, se crea un ciclo infinito [1].
+Corrección: Para evitar que ocurra un ciclo infinito, <code>z</code> debe decrementarse de manera que en un momento dado se vuelva menor que 0 [1].
+Código corregido:
+                <pre><code>while ( z &gt;= 0 ) {
+    suma += z;
+    --z;
+}</code></pre>
+            </li>
+        </ul>
+    </body>
+</html>

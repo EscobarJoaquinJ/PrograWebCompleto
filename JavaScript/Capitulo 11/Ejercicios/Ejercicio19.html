@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 19 -->
+<!-- Ejercicio 11.20 del libro -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 19</title>
+        <script src="Ejercicio19.js"></script>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC11.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicio 19</h1>
+        <h2>Implementación propia de String.lastIndexOf</h2>
+
+        <!-- Instrucción del ejercicio -->
+        <p>
+            Escriba su propia versi&oacute;n del m&eacute;todo <code>String.prototype.lastIndexOf</code> y &uacute;selo en una secuencia de comandos.
+        </p>
+
+        <form action="#">
+            <p>
+                <label for="cadenaOrigen"><strong>Cadena de origen (Texto principal):</strong></label><br>
+                <input id="cadenaOrigen" type="text" size="65" value="abcdefghijklmnopqrstuvwxyzabcdefghijklm">
+            </p>
+            <p>
+                <label for="subcadena"><strong>Subcadena a buscar:</strong></label><br>
+                <input id="subcadena" type="text" size="30" value="def">
+            </p>
+            <p>
+                <label for="indiceInicial"><strong>&Iacute;ndice inicial de b&uacute;squeda hacia atr&aacute;s (Opcional):</strong></label><br>
+                <input id="indiceInicial" type="number" value="35">
+                <input id="botonProbar" type="button" value="Probar miLastIndexOf">
+            </p>
+        </form>
+
+        <div id="resultados"></div>
+    </body>
+</html>

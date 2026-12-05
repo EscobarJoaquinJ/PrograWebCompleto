@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 12 -->
+<!-- Ejercicio 11.13 del libro -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 12</title>
+        <script src="Ejercicio12.js"></script>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC11.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicio 12</h1>
+        <h2>Búsqueda de ocurrencias de un carácter con indexOf</h2>
+
+        <!-- Instrucción del ejercicio -->
+        <p>
+            Escriba una secuencia de comandos que reciba como entrada varias l&iacute;neas de texto y un car&aacute;cter de b&uacute;squeda, y que utilice el m&eacute;todo <code>String indexOf</code> para determinar el n&uacute;mero de ocurrencias de ese car&aacute;cter en el texto.
+        </p>
+
+        <form action="#">
+            <p>
+                <label for="textoInput"><strong>Introduzca varias líneas de texto:</strong></label><br>
+                <textarea id="textoInput" rows="8" cols="70" placeholder="Escriba o pegue aquí su texto...">El objeto String de JavaScript provee métodos útiles como indexOf y lastIndexOf para buscar subcadenas y caracteres en una cadena de texto.</textarea>
+            </p>
+            <p>
+                <label for="caracterInput"><strong>Car&aacute;cter de b&uacute;squeda:</strong></label>
+                <input id="caracterInput" type="text" size="5" maxlength="1" value="a">
+                <input id="botonContar" type="button" value="Contar ocurrencias">
+            </p>
+        </form>
+
+        <h3>Resultado del conteo:</h3>
+        <div id="resultados"></div>
+    </body>
+</html>

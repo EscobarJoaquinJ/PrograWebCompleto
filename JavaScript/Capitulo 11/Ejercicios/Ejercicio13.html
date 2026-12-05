@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 13 -->
+<!-- Ejercicio 11.14 del libro -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 13</title>
+        <script src="Ejercicio13.js"></script>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC11.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicio 13</h1>
+        <h2>Ocurrencias de cada letra del alfabeto</h2>
+
+        <!-- Instrucción del ejercicio -->
+        <p>
+            Escriba una secuencia de comandos con base en el programa del ejercicio 11.13 que reciba como entrada varias l&iacute;neas de texto y utilice el m&eacute;todo <code>String indexOf</code> para determinar el n&uacute;mero total de ocurrencias de cada letra del alfabeto en ese texto. Las letras may&uacute;sculas y min&uacute;sculas deben contarse como una sola. Almacene los totales para cada letra en un arreglo, e imprima los valores en formato tabular en un elemento <code>textarea</code> de HTML5 despu&eacute;s de que se hayan determinado los totales.
+        </p>
+
+        <form action="#">
+            <p>
+                <label for="textoInput"><strong>Introduzca varias líneas de texto:</strong></label><br>
+                <textarea id="textoInput" rows="8" cols="75" placeholder="Escriba o pegue aquí su texto...">Ser o no ser: ese es el dilema. La programación orientada a objetos y el procesamiento de cadenas en JavaScript permiten construir herramientas analíticas potentes.</textarea>
+            </p>
+            <p>
+                <input id="botonContar" type="button" value="Contar frecuencia de letras">
+            </p>
+            <p>
+                <label for="salida"><strong>Tabla de frecuencias del alfabeto:</strong></label><br>
+                <textarea id="salida" rows="18" cols="45" readonly placeholder="Haga clic en 'Contar frecuencia de letras' para generar la tabla..."></textarea>
+            </p>
+        </form>
+    </body>
+</html>

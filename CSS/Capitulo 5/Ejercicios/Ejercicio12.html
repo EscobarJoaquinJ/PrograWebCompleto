@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 12 -->
+<!-- Ejercicio 5.14 del libro -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 12</title>
+        <style>
+            .contenedor-imagenes {
+                text-align: center;
+                margin-top: 30px;
+            }
+
+            .contenedor-imagenes img {
+                width: 150px;
+                height: 200px;
+                margin: 20px;
+                border: 2px solid black;
+                border-radius: 8px;
+                box-shadow: 5px 5px 10px dimgrey;
+                -webkit-transition: -webkit-transform 0.5s ease;
+                -moz-transition: -moz-transform 0.5s ease;
+                -o-transition: -o-transform 0.5s ease;
+                transition: transform 0.5s ease;
+            }
+
+            .contenedor-imagenes img:hover {
+                -webkit-transform: scale(1.2);
+                -moz-transform: scale(1.2);
+                -o-transform: scale(1.2);
+                transform: scale(1.2);
+            }
+        </style>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC5.html">Ir a la página principal</a>
+        <hr>
+
+        <h1><strong>Ejercicio 12</strong></h1>
+        <p><strong>(Transformaci&oacute;n con :hover)</strong> Cree un programa de transformaci&oacute;n que incluya cuatro im&aacute;genes. Cuando el usuario pase el rat&oacute;n sobre una imagen, el tama&ntilde;o de &eacute;sta debe aumentar por 20%.</p>
+
+        <h2><strong>Demostraci&oacute;n:</strong></h2>
+
+        <div class="contenedor-imagenes">
+            <img src="Imagen/jhtp.jpeg" alt="Imagen 1 - Portada Java">
+            <img src="Imagen/iw3htp.jpg" alt="Imagen 2 - Portada Internet & World Wide Web">
+            <img src="Imagen/cpphtp.jpeg" alt="Imagen 3 - Portada C++">
+            <img src="Imagen/csharphtp.jpg" alt="Imagen 4 - Portada Visual C#">
+        </div>
+    </body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 5 -->
+<!-- Ejercicio 3.7 del libro: Creación de un formulario con autocomplete -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 5</title>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC3.html">Ir a la página principal</a>
+        <hr>
+
+        <h1><strong>Ejercicio 5</strong></h1>
+        <h2><strong>Formulario de b&uacute;squeda con autocompletado</strong></h2>
+
+        <!-- Formulario con autocomplete activado para guardar y sugerir búsquedas previas -->
+        <form method="post" action="http://www.deitel.com" autocomplete="on">
+            <p>
+                <label>B&uacute;squeda:
+                    <input type="search" name="consultaBusqueda" placeholder="Escriba su consulta aqu&iacute;" autofocus required>
+                </label>
+            </p>
+
+            <p>
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Borrar">
+            </p>
+        </form>
+    </body>
+</html>

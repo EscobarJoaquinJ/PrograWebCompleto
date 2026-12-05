@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 6 -->
+<!-- Ejercicio 10.11 del libro -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 6</title>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC10.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicio 6</h1>
+
+        <p>Escriba instrucciones que realicen las siguientes operaciones para un arreglo unidimensional:</p>
+
+        <p><strong>a.-</strong> Establecer los 10 elementos del arreglo <code>cuentas</code> en ceros.</p>
+        <p><strong>Respuesta:</strong></p>
+        <pre><code>for ( var i = 0; i &lt; cuentas.length; ++i )
+{
+   cuentas[ i ] = 0;
+}</code></pre>
+        <p><em>Nota:</em> También se puede declarar e inicializar en ceros con una lista inicializadora: <code>var cuentas = [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ];</code></p>
+
+        <br>
+
+        <p><strong>b.-</strong> Sumar 1 a cada uno de los 15 elementos del arreglo <code>bono</code>.</p>
+        <p><strong>Respuesta:</strong></p>
+        <pre><code>for ( var i = 0; i &lt; bono.length; ++i )
+{
+   ++bono[ i ];
+}</code></pre>
+
+        <br>
+
+        <p><strong>c.-</strong> Mostrar los cinco valores del arreglo <code>mejoresPuntuaciones</code>, separado por espacios.</p>
+        <p><strong>Respuesta:</strong></p>
+        <pre><code>document.writeln( mejoresPuntuaciones.join( " " ) );</code></pre>
+        <p><em>O mediante un ciclo de iteración:</em></p>
+        <pre><code>var resultado = "";
+
+for ( var i = 0; i &lt; 5; ++i )
+{
+   resultado += mejoresPuntuaciones[ i ] + " ";
+}
+
+document.writeln( resultado );</code></pre>
+    </body>
+</html>

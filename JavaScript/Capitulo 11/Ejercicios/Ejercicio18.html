@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 18 -->
+<!-- Ejercicio 11.19 del libro -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 18</title>
+        <script src="Ejercicio18.js"></script>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC11.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicio 18</h1>
+        <h2>Implementación propia de String.indexOf</h2>
+
+        <!-- Instrucción del ejercicio -->
+        <p>
+            Escriba su propia versi&oacute;n del m&eacute;todo <code>String.prototype.indexOf</code> y &uacute;selo en una secuencia de comandos.
+        </p>
+
+        <form action="#">
+            <p>
+                <label for="cadenaOrigen"><strong>Cadena de origen (Texto principal):</strong></label><br>
+                <input id="cadenaOrigen" type="text" size="65" value="Aprender programación web con JavaScript y HTML5 es fascinante">
+            </p>
+            <p>
+                <label for="subcadena"><strong>Subcadena a buscar:</strong></label><br>
+                <input id="subcadena" type="text" size="30" value="JavaScript">
+            </p>
+            <p>
+                <label for="indiceInicial"><strong>&Iacute;ndice inicial de b&uacute;squeda:</strong></label><br>
+                <input id="indiceInicial" type="number" value="0" min="0">
+                <input id="botonProbar" type="button" value="Probar miIndexOf">
+            </p>
+        </form>
+
+        <div id="resultados"></div>
+    </body>
+</html>

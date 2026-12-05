@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<!-- Autoevaluacion -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Autoevaluacion</title>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC9.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicios de autoevaluacion</h1>
+
+        <h2>Complete las siguientes oraciones:</h2>
+
+        <h3>
+            <ul>
+                <li>a) Los módulos de programa en JavaScript se llaman ___.</li>
+                <li>b) Una función se invoca mediante el uso de un(a) ___.</li>
+                <li>c) Una variable que se conoce sólo dentro de la función en la que se define se llama ___.</li>
+                <li>d) La instrucción ___ en una función invocada puede usarse para pasar el valor de una expresión de regreso a la función que hizo la llamada.</li>
+                <li>e) La palabra clave ___ indica el comienzo de la definición de una función.</li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) funciones.</li>
+            <li>b) llamada a función.</li>
+            <li>c) variable local.</li>
+            <li>d) return.</li>
+            <li>e) function.</li>
+        </ul>
+
+        <h2>Para el programa de la figura 9.13 (<code>cubo.html</code>), indique el alcance (ya sea alcance global o alcance de función) de cada uno de los siguientes elementos:</h2>
+
+        <h3>
+            <ul>
+                <li>a) La variable <code>x</code>.</li>
+                <li>b) La variable <code>y</code>.</li>
+                <li>c) La función <code>cubo</code>.</li>
+                <li>d) La función <code>salida</code>.</li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) Alcance global. (Se declara en el script fuera de cualquier cuerpo de función).</li>
+            <li>b) Alcance de función. (Es un parámetro local de la función <code>cubo</code>).</li>
+            <li>c) Alcance global.</li>
+            <li>d) Alcance global.</li>
+        </ul>
+
+        <h2>Complete las siguientes oraciones:</h2>
+
+        <h3>
+            <ul>
+                <li>a) Las funciones definidas por el programador, variables globales y funciones globales de JavaScript son todas partes del objeto ___ [1].</li>
+                <li>b) La función ___ determina si su argumento es un número o no [1].</li>
+                <li>c) La función ___ recibe un argumento de cadena y devuelve una cadena en la que todos los espacios, puntuación, caracteres de acentuación y cualquier otro carácter que no esté en el conjunto de caracteres ASCII se codifican en un formato hexadecimal [1].</li>
+                <li>d) La función ___ recibe un argumento de cadena que representa el código de JavaScript a ejecutar [1].</li>
+                <li>e) La función ___ recibe una cadena como su argumento y devuelve una cadena en donde se decodifican todos los caracteres que se codificaron antes con escape [1, 4].</li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) Global.</li>
+            <li>b) isNaN.</li>
+            <li>c) escape.</li>
+            <li>d) eval.</li>
+            <li>e) unescape.</li>
+        </ul>
+
+        <h2>Complete las siguientes oraciones:</h2>
+
+        <h3>
+            <ul>
+                <li>a) El ___ de un identificador es la parte del programa en donde puede usarse.</li>
+                <li>b) Las tres formas de devolver el control de una función invocada al que la llamó son ___, ___ y ___.</li>
+                <li>c) La función ___ se utiliza para producir números aleatorios.</li>
+                <li>d) Las variables declaradas en un bloque o en la lista de parámetros de una función son de alcance ___.</li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) alcance. [1, 2]</li>
+            <li>b) <code>return;</code>, <code>return expresión;</code> y llegar a la llave derecha de cierre de una función (<code>}</code>). [1, 2]</li>
+            <li>c) Math.random. [1, 2]</li>
+            <li>d) local. [1, 2]</li>
+        </ul>
+
+        <h2>Localice el error en cada uno de los siguientes segmentos de programa y explique cómo corregirlo: [1]</h2>
+
+        <h3>
+            <ul>
+                <li>a)
+                    <pre><code>method g()
+{
+   document.writeln( "Dentro del m&eacute;todo g" );
+}</code></pre>
+                </li>
+                <li>b)
+                    <pre><code>// Esta funci&oacute;n debe devolver la suma de sus argumentos
+function suma(x, y)
+{
+   var resultado;
+   resultado = x + y;
+}</code></pre>
+                </li>
+                <li>c)
+                    <pre><code>function f( a );
+{
+   document.writeln( a );
+}</code></pre>
+                </li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) Error: <code>method</code> no es la palabra clave que se utiliza para comenzar la definición de una función [2]. Corrección: Cambiar <code>method</code> a <code>function</code> [2].</li>
+            <li>b) Error: Se supone que la función debe devolver un valor, pero no es así [2]. Corrección: Eliminar la variable <code>resultado</code> y colocar la instrucción <code>return x + y;</code> en la función, o agregar la instrucción <code>return resultado;</code> al final del cuerpo de la función [2].</li>
+            <li>c) Error: El punto y coma después del paréntesis derecho que encierra la lista de parámetros [2]. Corrección: Elimine el punto y coma después del paréntesis derecho de la lista de parámetros [3].</li>
+        </ul>
+
+        <h2>Escriba un programa de JavaScript completo para pedir al usuario el radio de una esfera y luego llame a la función <code>volumenEsfera</code> para calcular y mostrar el volumen de la esfera. Use la instrucción <code>volumen = ( 4.0 / 3.0 ) * Math.PI * Math.pow( radio, 3 );</code> para calcular el volumen. El usuario debe introducir el radio en el elemento <code>input</code> de HTML del tipo <code>"number"</code> en un elemento <code>form</code>. Proporcione al elemento <code>input</code> el valor de <code>id="campoRadio"</code>.</h2>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>
+                <pre><code>&lt;script&gt;
+    // Registrar el componente de escucha de eventos al cargar la ventana
+    function iniciar()
+    {
+        var boton = document.getElementById( "botonCalcular" );
+        boton.addEventListener( "click", mostrarVolumen, false );
+    } // fin de la función iniciar
+
+    // Obtener la entrada del usuario y calcular el resultado
+    function mostrarVolumen()
+    {
+        var campoEntrada = document.getElementById( "campoRadio" );
+        var radio = parseFloat( campoEntrada.value );
+        var resultado = document.getElementById( "resultado" );
+        resultado.innerHTML = "El volumen de la esfera es: " + volumenEsfera( radio );
+    } // fin de la función mostrarVolumen
+
+    // Función para calcular el volumen de una esfera dado su radio
+    function volumenEsfera( radio )
+    {
+        return ( 4.0 / 3.0 ) * Math.PI * Math.pow( radio, 3 );
+    } // fin de la función volumenEsfera
+
+    window.addEventListener( "load", iniciar, false );
+&lt;/script&gt;
+
+&lt;form action="#"&gt;
+    &lt;p&gt;
+        &lt;label&gt;Radio:
+            &lt;input id="campoRadio" type="number"&gt;
+        &lt;/label&gt;
+        &lt;input id="botonCalcular" type="button" value="Calcular"&gt;
+    &lt;/p&gt;
+&lt;/form&gt;
+&lt;p id="resultado"&gt;&lt;/p&gt;</code></pre>
+            </li>
+        </ul>
+    </body>
+</html>

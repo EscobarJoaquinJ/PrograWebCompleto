@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 8 -->
+<!-- Ejercicio 5.10 del libro -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 8</title>
+        <style>
+            .textbox {
+                margin-left: 75px;
+                background: lightgreen;
+                height: 100px;
+                width: 200px;
+                padding: 25px 0;
+                text-align: center;
+                font-size: 200%;
+                border: 3px solid DarkGreen;
+                border-radius: 15px;
+                -webkit-animation: inclinacion30 4s infinite linear;
+                -moz-animation: inclinacion30 4s infinite linear;
+                animation: inclinacion30 4s infinite linear;
+            }
+
+            @keyframes inclinacion30 {
+                0%   { transform: skew(0deg, 0deg); }
+                25%  { transform: skewY(30deg); }   /* Arriba / Abajo */
+                50%  { transform: skew(0deg, 0deg); }
+                75%  { transform: skewX(30deg); }   /* Izquierda / Derecha */
+                100% { transform: skew(0deg, 0deg); }
+            }
+
+            @-webkit-keyframes inclinacion30 {
+                0%   { -webkit-transform: skew(0deg, 0deg); }
+                25%  { -webkit-transform: skewY(30deg); }
+                50%  { -webkit-transform: skew(0deg, 0deg); }
+                75%  { -webkit-transform: skewX(30deg); }
+                100% { -webkit-transform: skew(0deg, 0deg); }
+            }
+
+            @-moz-keyframes inclinacion30 {
+                0%   { -moz-transform: skew(0deg, 0deg); }
+                25%  { -moz-transform: skewY(30deg); }
+                50%  { -moz-transform: skew(0deg, 0deg); }
+                75%  { -moz-transform: skewX(30deg); }
+                100% { -moz-transform: skew(0deg, 0deg); }
+            }
+        </style>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC5.html">Ir a la página principal</a>
+        <hr>
+
+        <h1><strong>Ejercicio 8</strong></h1>
+        <p><strong>(Inclinación)</strong> Modifique el ejemplo de inclinación en la figura 5.13 para inclinar el elemento de arriba hacia abajo 30deg, después de izquierda a derecha 30deg, alternando de manera indefinida.</p>
+
+        <h2><strong>Demostración:</strong></h2>
+
+        <div class="textbox">Inclinar 30&deg;</div>
+    </body>
+</html>

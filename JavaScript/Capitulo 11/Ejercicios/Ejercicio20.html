@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 20 -->
+<!-- Ejercicio 11.21 del libro -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 20</title>
+        <script src="Ejercicio20.js"></script>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC11.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicio 20</h1>
+        <h2>Palabras de tres letras a partir de una palabra de cinco letras</h2>
+
+        <!-- Instrucción del ejercicio -->
+        <p>
+            Escriba una secuencia de comandos que reciba como entrada una palabra de cinco letras y produzca todas las palabras posibles de tres letras basadas en las letras de la palabra de cinco letras. Muestre los resultados en un elemento <code>textarea</code> de HTML5.
+        </p>
+
+        <form action="#">
+            <p>
+                <label for="palabraInput">Introduzca una palabra de 5 letras:</label><br>
+                <input id="palabraInput" type="text" size="15" maxlength="5" value="ARBOL">
+                <input id="botonGenerar" type="button" value="Generar combinaciones">
+            </p>
+            <p>
+                <label for="salida"><strong>Palabras de 3 letras generadas:</strong></label><br>
+                <textarea id="salida" rows="18" cols="55" readonly placeholder="Las combinaciones aparecerán aquí..."></textarea>
+            </p>
+        </form>
+
+        <div id="mensajeError" style="color: red; margin-top: 10px;"></div>
+    </body>
+</html>

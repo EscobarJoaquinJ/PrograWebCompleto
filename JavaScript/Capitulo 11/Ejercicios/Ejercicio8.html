@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 8 -->
+<!-- Ejercicio 11.9 del libro -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 8</title>
+        <script src="Ejercicio8.js"></script>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC11.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicio 8</h1>
+        <h2>Traductor a latín cerdo (Pig Latin)</h2>
+
+        <!-- Instrucción del ejercicio -->
+        <p>
+            Escriba una secuencia de comandos que codifique frases en &ldquo;lat&iacute;n cerdo&rdquo; (<em>Pig Latin</em>). Para traducir una palabra a lat&iacute;n cerdo, coloque la primera letra de la palabra al final de la misma y agregue &ldquo;ay&rdquo;. As&iacute;, la palabra &ldquo;jump&rdquo; se convierte en &ldquo;umpjay&rdquo;, &ldquo;the&rdquo; se convierte en &ldquo;hetay&rdquo; y &ldquo;hola&rdquo; se convierte en &ldquo;olahay&rdquo;.
+        </p>
+        <p>
+            Escriba una funci&oacute;n <code>imprimirLatinCerdo</code> que reciba un enunciado, lo divida en palabras utilizando el m&eacute;todo <code>split</code> de <code>String</code> y traduzca cada palabra individualmente. Muestre la frase traducida en un elemento <code>textarea</code> de HTML5.
+        </p>
+
+        <form action="#">
+            <p>
+                <label for="enunciado">Escriba una frase en español o inglés:</label><br>
+                <input id="enunciado" type="text" size="60" value="el libro de javascript es genial">
+                <input id="botonTraducir" type="button" value="Traducir a latín cerdo">
+            </p>
+            <p>
+                <label for="salida"><strong>Traducción a latín cerdo:</strong></label><br>
+                <textarea id="salida" rows="6" cols="70" readonly placeholder="La traducción aparecerá aquí..."></textarea>
+            </p>
+        </form>
+    </body>
+</html>

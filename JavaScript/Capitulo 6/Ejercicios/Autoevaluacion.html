@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+
+<!-- Autoevaluacion -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Autoevaluacion</title>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC6.html">Ir a la página principal</a>
+        <hr>
+
+        <h1>Ejercicios de autoevaluacion</h1>
+
+        <h2>Complete las siguientes oraciones:</h2>
+
+        <h3>
+            <ul>
+                <li>a) ___ comienza un comentario de una sola línea.</li>
+                <li>b) Toda instrucción de JavaScript debe terminar con un(a) ___.</li>
+                <li>c) La instrucción ___ se utiliza para tomar decisiones.</li>
+                <li>d) El objeto ___ muestra diálogos <code>alert</code> y <code>prompt</code>.</li>
+                <li>e) Las palabras ___ están reservadas para uso de JavaScript.</li>
+                <li>f) Los métodos ___ y ___ del objeto ___ escriben texto de HTML5 en un documento de HTML5.</li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) <code>//</code></li>
+            <li>b) Punto y coma (<code>;</code>)</li>
+            <li>c) <code>if</code></li>
+            <li>d) <code>window</code></li>
+            <li>e) Clave</li>
+            <li>f) <code>write</code>, <code>writeln</code>, <code>document</code></li>
+        </ul>
+
+        <h2>Indique si cada uno de los siguientes enunciados es <em>verdadero</em> o <em>falso</em>. Si es <em>falso</em>, explique por qué.</h2>
+
+        <h3>
+            <ul>
+                <li>a) Los comentarios hacen que la computadora imprima el texto después de los caracteres <code>//</code> en la pantalla al momento de ejecución de la secuencia de comandos.</li>
+                <li>b) JavaScript considera que las variables <code>numero</code> y <code>NuMeRo</code> son idénticas.</li>
+                <li>c) El operador residuo (<code>%</code>) puede usarse sólo con operandos numéricos.</li>
+                <li>d) Los operadores aritméticos <code>*</code>, <code>/</code>, <code>%</code>, <code>+</code> y <code>-</code> tienen todos el mismo nivel de precedencia.</li>
+                <li>e) El método <code>parseInt</code> convierte un entero en una cadena.</li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) Falso. Los comentarios no provocan que se realice ninguna acción al ejecutar la secuencia de comandos. Se utilizan para documentar secuencias de comandos y mejorar su legibilidad.</li>
+            <li>b) Falso. JavaScript es susceptible al uso de mayúsculas, por lo que estas variables son distintas.</li>
+            <li>c) Verdadero.</li>
+            <li>d) Falso. Los operadores <code>*</code>, <code>/</code> y <code>%</code> están en el mismo nivel de precedencia; los operadores <code>+</code> y <code>-</code> están en un nivel menor de precedencia.</li>
+            <li>e) Falso. La función <code>parseInt</code> convierte una cadena en un valor entero.</li>
+        </ul>
+
+        <h2>Escriba instrucciones de JavaScript para realizar cada una de las siguientes tareas:</h2>
+
+        <h3>
+            <ul>
+                <li>a) Declare las variables <code>c</code>, <code>estaEsUnaVariable</code>, <code>q76354</code> y <code>numero</code>.</li>
+                <li>b) Muestre un diálogo que pida al usuario que escriba un entero. Muestre un valor predeterminado de 0 en el diálogo.</li>
+                <li>c) Convierta una cadena en un entero y almacene el valor convertido en la variable <code>edad</code>. Suponga que la cadena se almacena en <code>valorCadena</code>.</li>
+                <li>d) Si la variable <code>numero</code> no es igual a 7, muestre "La variable numero no es igual a 7" en un diálogo de mensaje.</li>
+                <li>e) Produzca una línea de texto de HTML5 que muestre el mensaje "Esto es JavaScript" en el documento de HTML5.</li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) <code>var c, estaEsUnaVariable, q76354, numero;</code></li>
+            <li>b) <code>valor = window.prompt( "Escriba un entero", "0" );</code></li>
+            <li>c) <code>var edad = parseInt( valorCadena );</code></li>
+            <li>d)
+                <pre><code>if ( numero != 7 )
+   window.alert( "La variable numero no es igual a 7" );</code></pre>
+            </li>
+            <li>e) <code>document.writeln( "Esto es JavaScript" );</code></li>
+        </ul>
+
+        <h2>Identifique y corrija los errores en cada una de las siguientes instrucciones:</h2>
+
+        <h3>
+            <ul>
+                <li>a)
+                    <pre><code>if ( c &lt; 7 );
+   window.alert( "c es menor que 7" );</code></pre>
+                </li>
+                <li>b)
+                    <pre><code>if ( c -&gt; 7 )
+   window.alert( "c es igual o mayor que 7" );</code></pre>
+                </li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) Error: No debe haber un punto y coma después del paréntesis derecho de la condición en la instrucción <code>if</code> [2]. Corrección: Elimine el punto y coma después del paréntesis derecho [2]. <em>(Nota: El resultado de este error es que la instrucción de salida se ejecuta siempre, independientemente de si la condición es verdadera o falsa, ya que el punto y coma actúa como una instrucción vacía)</em> [2].</li>
+            <li>b) Error: El operador relacional <code>-&gt;</code> es incorrecto [3]. Corrección: Cambie <code>-&gt;</code> por <code>&gt;=</code> [3].</li>
+        </ul>
+
+        <h2>Escriba una instrucción (o comentario) para realizar cada una de las siguientes tareas:</h2>
+
+        <h3>
+            <ul>
+                <li>a) Indique que una secuencia de comandos calculará el producto de tres enteros [<em>Sugerencia: use texto que ayude a documentar una secuencia de comandos</em>].</li>
+                <li>b) Declare las variables <code>x</code>, <code>y</code>, <code>z</code> y <code>resultado</code>.</li>
+                <li>c) Declare las variables <code>xVal</code>, <code>yVal</code> y <code>zVal</code>.</li>
+                <li>d) Pida al usuario que introduzca el primer valor, lea el valor del usuario y almacénelo en la variable <code>xVal</code>.</li>
+                <li>e) Pida al usuario que introduzca el segundo valor, lea el valor del usuario y almacénelo en la variable <code>yVal</code>.</li>
+                <li>f) Pida al usuario que introduzca el tercer valor, lea el valor del usuario y almacénelo en la variable <code>zVal</code>.</li>
+                <li>g) Convierta la cadena <code>xVal</code> en un entero y almacene el resultado en la variable <code>x</code>.</li>
+                <li>h) Convierta la cadena <code>yVal</code> en un entero y almacene el resultado en la variable <code>y</code>.</li>
+                <li>i) Convierta la cadena <code>zVal</code> en un entero y almacene el resultado en la variable <code>z</code>.</li>
+                <li>j) Calcule el producto de los tres enteros contenidos en las variables <code>x</code>, <code>y</code> y <code>z</code>, y asigne el resultado a la variable <code>resultado</code>.</li>
+                <li>k) Escriba una línea de texto de HTML5 que contenga la cadena "El producto es " seguida del valor de la variable <code>resultado</code>.</li>
+            </ul>
+        </h3>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>a) <code>// Calcula el producto de tres enteros.</code></li>
+            <li>b) <code>var x, y, z, resultado;</code></li>
+            <li>c) <code>var xVal, yVal, zVal;</code></li>
+            <li>d) <code>xVal = window.prompt( "Escriba el primer entero:", "0" );</code></li>
+            <li>e) <code>yVal = window.prompt( "Escriba el segundo entero:", "0" );</code></li>
+            <li>f) <code>zVal = window.prompt( "Escriba el tercer entero:", "0" );</code></li>
+            <li>g) <code>x = parseInt( xVal );</code></li>
+            <li>h) <code>y = parseInt( yVal );</code></li>
+            <li>i) <code>z = parseInt( zVal );</code></li>
+            <li>j) <code>resultado = x * y * z;</code></li>
+            <li>k) <code>document.writeln( "&lt;h1&gt;El producto es " + resultado + "&lt;/h1&gt;" );</code></li>
+        </ul>
+
+        <h2>Use las instrucciones que escribió en el ejercicio 6.5 para escribir una secuencia de comandos completa que calcule e imprima el producto de tres enteros.</h2>
+
+        <h5>Respuestas</h5>
+
+        <ul>
+            <li>
+                <pre><code>// Calcula el producto de tres enteros
+var x, y, z, resultado;
+var xVal, yVal, zVal;
+
+// Lee los números del usuario como cadenas
+xVal = window.prompt( "Escriba el primer entero:", "0" );
+yVal = window.prompt( "Escriba el segundo entero:", "0" );
+zVal = window.prompt( "Escriba el tercer entero:", "0" );
+
+// Convierte los números de cadenas a enteros
+x = parseInt( xVal );
+y = parseInt( yVal );
+z = parseInt( zVal );
+
+// Calcule el producto
+resultado = x * y * z;
+
+// Muestra los resultados
+document.writeln( "&lt;h1&gt;El producto es " + resultado + "&lt;/h1&gt;" );</code></pre>
+            </li>
+        </ul>
+    </body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<!-- Ejercicio 8 -->
+<!-- Ejercicio 7.16 del libro -->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejercicio 8</title>
+        <style>
+            table {
+                border-collapse: collapse;
+            }
+            th, td {
+                border: 1px solid black;
+                padding: 4px 15px;
+                text-align: center; /* CSS para centrar los datos en cada columna */
+            }
+        </style>
+        <script>
+            // Generación de la tabla HTML5
+            document.writeln( "<table>" );
+            document.writeln( "<thead><tr><th>N</th><th>10*N</th><th>100*N</th><th>1000*N</th></tr></thead>" );
+            document.writeln( "<tbody>" );
+
+            // Ciclo para generar las filas con N del 1 al 6
+            var n = 1;
+            while ( n <= 6 )
+            {
+                document.writeln( "<tr><td>" + n + "</td><td>" + ( 10 * n ) +
+                    "</td><td>" + ( 100 * n ) + "</td><td>" + ( 1000 * n ) + "</td></tr>" );
+                ++n;
+            } // fin de while
+
+            document.writeln( "</tbody>" );
+            document.writeln( "</table>" );
+        </script>
+    </head>
+
+    <body>
+        <a href="../Indices/IndiceC7.html">Ir a la página principal</a>
+        <hr>
+
+        <h1><strong>Ejercicio 8</strong></h1>
+        <p><strong>(Tabla de valores)</strong> Escriba una secuencia de comandos que utilice ciclos para imprimir la siguiente tabla de valores. Muestre los resultados en una tabla de HTML5. Use CSS para centrar los datos en cada columna. [1]</p>
+    </body>
+</html>
